@@ -133,26 +133,11 @@ const recordSpanError = (span, error) => {
 	span.recordException(exception);
 };
 
-const dispatcher = tracer.startActiveSpan(
-	"mediaWiki.defaultDispatcher",
-	span => {
-		try {
-			const agent = new Agent({
-				keepAliveTimeout: 30e3,
-				allowH2: true,
-				connect: { preferH2: true },
-			});
-			span.setAttribute("mediawiki.http.dispatcher", "shared");
-			span.setStatus({ code: SpanStatusCode.OK });
-			return agent;
-		} catch (e) {
-			recordSpanError(span, e);
-			throw e;
-		} finally {
-			span.end();
-		}
-	},
-);
+const dispatcher = new Agent({
+	keepAliveTimeout: 30e3,
+	allowH2: true,
+	connect: { preferH2: true },
+});
 
 /** @type { WeakMap<Cookies, Session> } */
 const sessions = new WeakMap();

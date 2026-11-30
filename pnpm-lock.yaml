@@ -16,10 +16,10 @@ importers:
         version: 31.0.1
       undici:
         specifier: latest
-        version: 8.13.1
+        version: 8.14.0
       wikiparser-node:
         specifier: latest
-        version: 2.1.0
+        version: 2.2.1
     devDependencies:
       types-mediawiki:
         specifier: latest
@@ -79,8 +79,8 @@ packages:
       culori:
         optional: true
 
-  '@bhsd/nodejs@1.3.0':
-    resolution: {integrity: sha512-xHfjapiQjJbM3m0PXQfeoLM6NHrJ4VkyidGmTlGbAB1Ny62BlYDNKvb1aWdoYLeGKN6+DlBkNPx3a4/H2q/JOQ==, tarball: https://registry.npmjs.org/@bhsd/nodejs/-/nodejs-1.3.0.tgz}
+  '@bhsd/nodejs@1.4.0':
+    resolution: {integrity: sha512-K8N2eoMlvpWZOnkEDLXWLnjmscXwu5JyNP20H/+/pdrr55W2No3bTAwcbSlvdq7wZayGPrNxRbxN/LFn6U/uxQ==, tarball: https://registry.npmjs.org/@bhsd/nodejs/-/nodejs-1.4.0.tgz}
     engines: {node: ^22.13.0 || >=24.11.0}
 
   '@bhsd/stylelint-util@2.0.0':
@@ -611,8 +611,8 @@ packages:
   '@types/memcached@2.2.10':
     resolution: {integrity: sha512-AM9smvZN55Gzs2wRrqeMHVP7KE8KWgCJO/XL5yCly2xF6EKa4YlbpK+cLSAH4NG/Ah64HrlegmGqW8kYws7Vxg==, tarball: https://registry.npmjs.org/@types/memcached/-/memcached-2.2.10.tgz}
 
-  '@types/node@26.6.7':
-    resolution: {integrity: sha512-tovuRfrUILu6v46bMG+BgXxMvsqPBx2WO2as8Rpln+JTff1dbexMtAM4KFTejmL0axsnSWViCW7MecUQpLuBRA==, tarball: https://registry.npmjs.org/@types/node/-/node-26.6.7.tgz}
+  '@types/node@26.6.11':
+    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==, tarball: https://registry.npmjs.org/@types/node/-/node-26.6.11.tgz}
 
   '@types/oojs-ui@0.46.4':
     resolution: {integrity: sha512-tpQyPjxr6FhMRNaactbjNXkr4uCsKNQMOVNJiAO5AvzxoPddChNZp4gG37Pm80jAeDP11k9ww4durnEjzqqKsQ==, tarball: https://registry.npmjs.org/@types/oojs-ui/-/oojs-ui-0.46.4.tgz}
@@ -678,8 +678,8 @@ packages:
   color-name@1.1.4:
     resolution: {integrity: sha512-dOy+3AuW3a2wNbZHIuMZpTcgjGuLU/uBL/ubcZF9OXbDo8ff4O8yVp5Bf0efS8uEoYo5q4Fx7dY9OgQGXgAsQA==, tarball: https://registry.npmjs.org/color-name/-/color-name-1.1.4.tgz}
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==, tarball: https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.0.6.tgz}
+  cross-spawn@7.1.1:
+    resolution: {integrity: sha512-5C1f5EJPk6MZcJQRmWrfv8T5Vo+9H/OIZTOJdrTAZlmQDeMdmZxMQD6IHJMkvmF253SajbDvJ8UHJy3xjj9tyA==, tarball: https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.1.1.tgz}
     engines: {node: '>= 8'}
 
   culori@4.0.2:
@@ -718,10 +718,6 @@ packages:
   encoding-japanese@2.5.0:
     resolution: {integrity: sha512-5TKhaMWTUF777NQ16OrAkJFuEd1uOnEBw8ODeXFTc/Y9csZZQ6/jiIS5r4aFuzfowu9gLGrE51zqI2H0dLwlmg==, tarball: https://registry.npmjs.org/encoding-japanese/-/encoding-japanese-2.5.0.tgz}
     engines: {node: '>=18.0.0'}
-
-  entities@8.1.0:
-    resolution: {integrity: sha512-kxL7msIffSuh9aaFAMD7rxAIuTRMAHMeBtgHW2yUdWw732ZNh4MehkF2gdjvtdmikkaIP9bFDDJOPlsvm7avrA==, tarball: https://registry.npmjs.org/entities/-/entities-8.1.0.tgz}
-    engines: {node: '>=20.19.0'}
 
   entities@9.0.0:
     resolution: {integrity: sha512-oJFNDJg3kTPwAD1cNn2+WmUq4wFoo09npc3Ydf1D7ED4smRiWrsKnaLxykrTWgyGEcusc87P5dxlAleol9kpkg==, tarball: https://registry.npmjs.org/entities/-/entities-9.0.0.tgz}
@@ -951,17 +947,17 @@ packages:
     resolution: {integrity: sha512-yDPMNjp4WyfYBkHnjIRLfca1i6KMyGCtsVgoKe/z1+6vukgaENdgGBZt+ZmKPc4gavvEZ5OgHfHdrazhgNyG7w==, tarball: https://registry.npmjs.org/strip-ansi/-/strip-ansi-7.2.0.tgz}
     engines: {node: '>=12'}
 
-  systeminformation@5.33.26:
-    resolution: {integrity: sha512-/AfmkcUh5/Zgul9vJgTzRqdyeeAkkZM857cXkN1CLzdj3gVvdij9EICcNcl3/nMGsr3A2uRvPmpCy2YX1A9uiQ==, tarball: https://registry.npmjs.org/systeminformation/-/systeminformation-5.33.26.tgz}
+  systeminformation@5.33.28:
+    resolution: {integrity: sha512-WTUQXga/NSQvBYOT5DJPOq4O5twFc1ZPlb+PmBWv+tyC9AoUpLghZafnQjywBU2rinf+wWG7MIJ7OBCOayJZOg==, tarball: https://registry.npmjs.org/systeminformation/-/systeminformation-5.33.28.tgz}
     engines: {node: '>=10.0.0'}
     os: [darwin, linux, win32, freebsd, openbsd, netbsd, sunos, android]
     hasBin: true
 
-  tldts-core@7.5.5:
-    resolution: {integrity: sha512-rEJz/8cJFY/bdF354gl14yxavbrIbvM+FcbkYVQ6CSCMQTJdUFUIm39TTWSiGPvcpQh7/F6qHrD3SkwwdgtDCw==, tarball: https://registry.npmjs.org/tldts-core/-/tldts-core-7.5.5.tgz}
+  tldts-core@7.6.3:
+    resolution: {integrity: sha512-HjQiEhyxofqR2GM1cOp8CSwMYoKpmz/guhmZniTUayo7W/8d6uXebMelNanMFwRz0jKcMIprTzQDLuPdDyTBNA==, tarball: https://registry.npmjs.org/tldts-core/-/tldts-core-7.6.3.tgz}
 
-  tldts@7.5.5:
-    resolution: {integrity: sha512-Hy6IImaWALzJOgCIss4gIFi4G0M9lqk95pFKCUVxQPZw+biZ1Pv6f28JpYgahpJB+BufA0HYsIU/aP/WIx3KRg==, tarball: https://registry.npmjs.org/tldts/-/tldts-7.5.5.tgz}
+  tldts@7.6.3:
+    resolution: {integrity: sha512-x/ocO0PagQVYQHoAk19SsR9j/ylnRLU82sugMUl9eGdHGHgw46NLzopvcYDUCW/kgVFwJe/syU9dMjbrS2e5cQ==, tarball: https://registry.npmjs.org/tldts/-/tldts-7.6.3.tgz}
     hasBin: true
 
   tough-cookie@6.1.0:
@@ -986,8 +982,8 @@ packages:
   undici-types@8.9.0:
     resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==, tarball: https://registry.npmjs.org/undici-types/-/undici-types-8.9.0.tgz}
 
-  undici@8.13.1:
-    resolution: {integrity: sha512-Kt7EaPjh0s93lJH/PmW3d5rhkcpUa6fS3jqZ7+YGxNd9L7Xy/i827xe4C2uhhq+pJebM4tQOl5AgHmW11G5Skg==, tarball: https://registry.npmjs.org/undici/-/undici-8.13.1.tgz}
+  undici@8.14.0:
+    resolution: {integrity: sha512-MqM6wqORYo0jb1WFUwFKZTFWFz6VeBMPj9op5Hq+RvlrQjISQCyLEfx5+/iqOLWC/LL1HliJ5t0NP1BgYpXeVQ==, tarball: https://registry.npmjs.org/undici/-/undici-8.14.0.tgz}
     engines: {node: '>=22.19.0'}
 
   vscode-languageserver-types@3.18.6:
@@ -1018,8 +1014,8 @@ packages:
     engines: {node: '>= 8'}
     hasBin: true
 
-  wikiparser-node@2.1.0:
-    resolution: {integrity: sha512-/gKYenIbrnb0gd/GBG14lpaOHf1XQkq3VrKkt/LRC03f7Q0HySqfnLMs9+FjrPRZOs/KJv+936DakHe0x/iPoQ==, tarball: https://registry.npmjs.org/wikiparser-node/-/wikiparser-node-2.1.0.tgz}
+  wikiparser-node@2.2.1:
+    resolution: {integrity: sha512-3DBb/cTcbxygxJR5Z2xFMbAtHe1fFL6exaE+xv5NZ/sQKU6IuSQ4FyC+yAO34beV542jYrgi0JVGHj8dew2i4Q==, tarball: https://registry.npmjs.org/wikiparser-node/-/wikiparser-node-2.2.1.tgz}
     engines: {node: ^22.13.0 || >=24.11.0}
     hasBin: true
     peerDependencies:
@@ -1099,7 +1095,7 @@ snapshots:
     optionalDependencies:
       culori: 4.0.2
 
-  '@bhsd/nodejs@1.3.0': {}
+  '@bhsd/nodejs@1.4.0': {}
 
   '@bhsd/stylelint-util@2.0.0': {}
 
@@ -1445,7 +1441,7 @@ snapshots:
     dependencies:
       '@opentelemetry/api': 1.10.0
       '@opentelemetry/instrumentation': 0.301.2(@opentelemetry/api@1.10.0)
-      systeminformation: 5.33.26
+      systeminformation: 5.33.28
     transitivePeerDependencies:
       - supports-color
     optional: true
@@ -1883,7 +1879,7 @@ snapshots:
 
   '@types/connect@3.4.38':
     dependencies:
-      '@types/node': 26.6.7
+      '@types/node': 26.6.11
     optional: true
 
   '@types/jquery@3.5.34':
@@ -1892,10 +1888,10 @@ snapshots:
 
   '@types/memcached@2.2.10':
     dependencies:
-      '@types/node': 26.6.7
+      '@types/node': 26.6.11
     optional: true
 
-  '@types/node@26.6.7':
+  '@types/node@26.6.11':
     dependencies:
       undici-types: 8.9.0
     optional: true
@@ -1914,7 +1910,7 @@ snapshots:
 
   '@types/pg@8.15.6':
     dependencies:
-      '@types/node': 26.6.7
+      '@types/node': 26.6.11
       pg-protocol: 1.16.1
       pg-types: 2.2.0
     optional: true
@@ -1975,7 +1971,7 @@ snapshots:
   color-name@1.1.4:
     optional: true
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.1:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -2012,8 +2008,6 @@ snapshots:
 
   encoding-japanese@2.5.0: {}
 
-  entities@8.1.0: {}
-
   entities@9.0.0: {}
 
   es-module-lexer@3.0.5:
@@ -2033,7 +2027,7 @@ snapshots:
 
   foreground-child@3.3.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.1
       signal-exit: 4.1.0
     optional: true
 
@@ -2139,7 +2133,7 @@ snapshots:
       parse5-parser-stream: 8.1.1
       saxes: 6.0.0
       tough-cookie: 6.1.0
-      undici: 8.13.1
+      undici: 8.14.0
       w3c-xmlserializer: 6.0.0
       webidl-conversions: 8.0.1
       whatwg-mimetype: 5.0.0
@@ -2248,7 +2242,7 @@ snapshots:
       '@protobufjs/path': 1.1.2
       '@protobufjs/pool': 1.1.0
       '@protobufjs/utf8': 1.1.2
-      '@types/node': 26.6.7
+      '@types/node': 26.6.11
       long: 5.3.2
     optional: true
 
@@ -2309,18 +2303,18 @@ snapshots:
       ansi-regex: 6.6.0
     optional: true
 
-  systeminformation@5.33.26:
+  systeminformation@5.33.28:
     optional: true
 
-  tldts-core@7.5.5: {}
+  tldts-core@7.6.3: {}
 
-  tldts@7.5.5:
+  tldts@7.6.3:
     dependencies:
-      tldts-core: 7.5.5
+      tldts-core: 7.6.3
 
   tough-cookie@6.1.0:
     dependencies:
-      tldts: 7.5.5
+      tldts: 7.6.3
 
   tr46@7.0.0:
     dependencies:
@@ -2337,7 +2331,7 @@ snapshots:
   undici-types@8.9.0:
     optional: true
 
-  undici@8.13.1: {}
+  undici@8.14.0: {}
 
   vscode-languageserver-types@3.18.6: {}
 
@@ -2365,14 +2359,15 @@ snapshots:
       isexe: 2.0.0
     optional: true
 
-  wikiparser-node@2.1.0:
+  wikiparser-node@2.2.1:
     dependencies:
       '@bhsd/cm-util': 2.4.3
       '@bhsd/common': 4.2.0(culori@4.0.2)
-      '@bhsd/nodejs': 1.3.0
+      '@bhsd/nodejs': 1.4.0
       '@bhsd/stylelint-util': 2.0.0
       culori: 4.0.2
-      entities: 8.1.0
+      entities: 9.0.0
+      parse5: 8.1.1
       vscode-languageserver-types: 3.18.6
     transitivePeerDependencies:
       - '@codemirror/state'
