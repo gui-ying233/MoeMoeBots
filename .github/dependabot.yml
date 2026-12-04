@@ -4,11 +4,19 @@ updates:
       directory: /
       schedule:
           interval: daily
+      groups:
+          all-dependencies:
+              patterns:
+                  - "*"
       cooldown:
           default-days: 1
     - package-ecosystem: github-actions
       directory: /
       schedule:
           interval: daily
+      groups:
+          all-dependencies:
+              patterns:
+                  - "*"
       cooldown:
           default-days: 1
