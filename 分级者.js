@@ -27,7 +27,8 @@ async function getEsrbRank(searchTitle, gameName) {
 	const response = await fetch(
 		`https://www.esrb.org/wp-json/esrb/v1/search?${query}`,
 	);
-	if (!response.ok) throw new Error(`ESRB 查询失败（HTTP ${response.status}）`);
+	if (!response.ok)
+		throw new Error(`ESRB 查询失败（HTTP ${response.status}）`);
 
 	const { found, html_results: html } = await response.json();
 	if (!Number.isInteger(found) || typeof html !== "string")
@@ -130,11 +131,9 @@ async function getEsrbRank(searchTitle, gameName) {
 								);
 							}),
 					);
-					const gameName = new JSDOM(
-						WikiParser.parse(
-							`<div id="gameName">${originalName.toString().trim()}</div>`,
-						).toHtml(),
-					).window.document.getElementById("gameName").textContent;
+					const gameName = WikiParser.plainText(
+						originalName.toString().trim(),
+					);
 					console.log(`原名：${gameName}`);
 					let enName;
 					const getEnName = async () => {
@@ -174,9 +173,6 @@ async function getEsrbRank(searchTitle, gameName) {
 							},
 						);
 					};
-					root.querySelectorAll(
-						"template#Template:游戏分级 > parameter",
-					);
 					for (const param of root.querySelectorAll(
 						"template#Template:游戏分级 > parameter",
 					)) {
@@ -254,7 +250,9 @@ async function getEsrbRank(searchTitle, gameName) {
 												await getEnName(),
 												gameName,
 											);
-											console.log(`ESRB-${esrbRank ?? "RP"}`);
+											console.log(
+												`ESRB-${esrbRank ?? "RP"}`,
+											);
 											if (!esrbRank) break;
 											param.setValue(esrbRank);
 											break;
