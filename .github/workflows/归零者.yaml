@@ -16,7 +16,7 @@ jobs:
               with:
                   egress-policy: audit
             - name: 准备 Socket Firewall
-              uses: socketdev/action@ba6de6cc0565af1f42295590380973573297e31f # main
+              uses: socketdev/action@9ba0dc64cc8718a5e775c1cbcad779f4788bf6a6 # main
               with:
                   mode: firewall
                   job-summary: errors
