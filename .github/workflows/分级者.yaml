@@ -14,11 +14,6 @@ jobs:
               uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # main
               with:
                   egress-policy: audit
-            - name: 准备 Socket Firewall
-              uses: socketdev/action@9ba0dc64cc8718a5e775c1cbcad779f4788bf6a6 # main
-              with:
-                  mode: firewall
-                  job-summary: errors
             - name: 签出
               uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # main
             - name: 准备 node.js
@@ -30,6 +25,11 @@ jobs:
               with:
                   version: 12
                   cache: true
+            - name: 准备 Socket Firewall
+              uses: socketdev/action@9ba0dc64cc8718a5e775c1cbcad779f4788bf6a6 # main
+              with:
+                  mode: firewall
+                  job-summary: errors
             - name: 安装 pnpm 依赖
               run: sfw pnpm install --prod
             - name: 准备 Tailscale
