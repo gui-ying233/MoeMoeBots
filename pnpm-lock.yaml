@@ -19,7 +19,7 @@ importers:
         version: 8.14.1
       wikiparser-node:
         specifier: latest
-        version: 2.3.1
+        version: 2.4.0
     devDependencies:
       types-mediawiki:
         specifier: latest
@@ -934,8 +934,8 @@ packages:
     resolution: {integrity: sha512-geKklwTwLAni5atRuPoIyfEM4UnKir8/tK6UuloFwdtsZzf/7AHzqlKg0CAuY+ofhevq26WEub66RWVn9TTAAg==}
     engines: {node: ^22.14.0 || >=24.0.0}
 
-  wikiparser-node@2.3.1:
-    resolution: {integrity: sha512-De0sUp70Xf6ExERDpZmZQDw9gt3h8evM2iwRDG0TWPFaNt0cLFvAl1bTPrSGrOyLRYLprLDkP0dbLtXtjNm5Fw==}
+  wikiparser-node@2.4.0:
+    resolution: {integrity: sha512-d8GRKImhozoM21zANklCArUY7bL4ZeaZ90TXuYjAf5YvOW/sIvvw8kjNookcZM0F2Q50TqYTvNBAUkZIL4lvFw==}
     engines: {node: ^22.13.0 || >=24.11.0}
     hasBin: true
     peerDependencies:
@@ -2174,7 +2174,7 @@ snapshots:
     transitivePeerDependencies:
       - '@noble/hashes'
 
-  wikiparser-node@2.3.1:
+  wikiparser-node@2.4.0:
     dependencies:
       '@bhsd/cm-util': 2.4.3
       '@bhsd/common': 5.0.0(culori@4.0.2)
